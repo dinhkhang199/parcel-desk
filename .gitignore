@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+.env*
+model/
+run/
+my-run/
+cloud-run/

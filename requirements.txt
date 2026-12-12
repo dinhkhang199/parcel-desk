@@ -1,0 +1,4 @@
+sentry-sdk==3.0.2
+onnxruntime==1.32.0
+numpy==2.5.5
+tokenizers==0.23.3
